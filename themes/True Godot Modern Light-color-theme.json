@@ -1587,6 +1587,7 @@
 		}
 	],
 	"semanticTokenColors": {
+		"gdscriptMember": "#0066AD",
 		"namespace": "#2E7366",
 		"module": "#2E7366",
 		"class": "#009933",

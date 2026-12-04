@@ -57,7 +57,17 @@
   "categories": [
     "Themes"
   ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:gdscript"
+  ],
   "contributes": {
+    "semanticTokenTypes": [
+      {
+        "id": "gdscriptMember",
+        "description": "A GDScript class member (variable, constant, signal, method or enum) used by name, shown in the member colour from Godot 4.6"
+      }
+    ],
     "themes": [
       {
         "label": "True Godot",

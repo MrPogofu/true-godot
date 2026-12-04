@@ -13,6 +13,8 @@ All the colours are taken straight from the Godot 4 editor, so your code should 
 * **True Godot Modern**: the Godot 4.6+ default Modern theme
 * **True Godot Modern Light**: the Godot 4.6+ Modern Light theme
 
+The Modern themes also colour your script's own variables, constants, signals and methods wherever you use them, just like the Godot 4.6 script editor.
+
 ### Language Support:
 
 * **GD Script** (with the [godot-tools](https://marketplace.visualstudio.com/items?itemName=geequlim.godot-tools) extension)
