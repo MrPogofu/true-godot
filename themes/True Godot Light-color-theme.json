@@ -1,0 +1,1641 @@
+{
+	"$schema": "vscode://schemas/color-theme",
+	"name": "True Godot Light",
+	"type": "light",
+	"semanticHighlighting": true,
+	"colors": {
+		// Godot 4.4 editor palette (Light preset): base #E6E6E6, accent #2E80FF, contrast -0.06
+		"foreground": "#393939",
+		"disabledForeground": "#00000059",
+		"descriptionForeground": "#393939B3",
+		"errorForeground": "#CC3838",
+		"focusBorder": "#2E80FF",
+		"selection.background": "#2E80FF66",
+		"icon.foreground": "#1D1D1D",
+		"widget.shadow": "#0000004D",
+		"sash.hoverBorder": "#2E80FF",
+		"textLink.foreground": "#2E80FF",
+		"textLink.activeForeground": "#2566CC",
+		"textPreformat.foreground": "#00009C",
+		"textPreformat.background": "#F3F3F3",
+		"textBlockQuote.background": "#F3F3F3",
+		"textBlockQuote.border": "#2E80FF",
+		"textCodeBlock.background": "#FFFFFF",
+		"textSeparator.foreground": "#0000001A",
+
+		"titleBar.activeBackground": "#FAFAFA",
+		"titleBar.activeForeground": "#393939",
+		"titleBar.inactiveBackground": "#FAFAFA",
+		"titleBar.inactiveForeground": "#39393999",
+		"titleBar.border": "#FAFAFA",
+		"commandCenter.background": "#E5E5E5",
+		"commandCenter.foreground": "#393939",
+		"commandCenter.activeBackground": "#CCCCCC",
+		"commandCenter.border": "#00000000",
+		"commandCenter.activeBorder": "#00000000",
+		"menubar.selectionBackground": "#E5E5E5",
+		"menu.background": "#E5E5E5",
+		"menu.foreground": "#1D1D1D",
+		"menu.selectionBackground": "#CCCCCC",
+		"menu.selectionForeground": "#000000",
+		"menu.separatorBackground": "#0000001A",
+		"menu.border": "#FAFAFA",
+
+		"activityBar.background": "#E5E5E5",
+		"activityBar.foreground": "#1D1D1D",
+		"activityBar.inactiveForeground": "#39393980",
+		"activityBar.activeBorder": "#2E80FF",
+		"activityBar.border": "#00000000",
+		"activityBarBadge.background": "#2E80FF",
+		"activityBarBadge.foreground": "#FFFFFF",
+		"activityBarTop.foreground": "#1D1D1D",
+		"activityBarTop.activeBorder": "#2E80FF",
+		"activityBarTop.inactiveForeground": "#39393980",
+
+		"sideBar.background": "#F3F3F3",
+		"sideBar.foreground": "#393939",
+		"sideBar.border": "#FAFAFA",
+		"sideBarTitle.foreground": "#393939",
+		"sideBarSectionHeader.background": "#E5E5E5",
+		"sideBarSectionHeader.foreground": "#393939",
+		"sideBarSectionHeader.border": "#00000000",
+		"sideBarStickyScroll.background": "#F3F3F3",
+
+		"list.hoverBackground": "#E3EAF4",
+		"list.activeSelectionBackground": "#BDD3F6",
+		"list.activeSelectionForeground": "#000000",
+		"list.inactiveSelectionBackground": "#C0D6F9",
+		"list.inactiveSelectionForeground": "#1D1D1D",
+		"list.focusBackground": "#BDD3F6",
+		"list.focusOutline": "#2E80FF",
+		"list.focusAndSelectionOutline": "#A1A1A1",
+		"list.highlightForeground": "#2E80FF",
+		"list.focusHighlightForeground": "#2566CC",
+		"list.errorForeground": "#CC3838",
+		"list.warningForeground": "#D18F1A",
+		"list.dropBackground": "#2E80FF33",
+		"list.deemphasizedForeground": "#39393980",
+		"tree.indentGuidesStroke": "#0000001A",
+		"tree.inactiveIndentGuidesStroke": "#0000000D",
+
+		"editorGroupHeader.tabsBackground": "#F3F3F3",
+		"editorGroupHeader.noTabsBackground": "#E5E5E5",
+		"editorGroupHeader.tabsBorder": "#00000000",
+		"editorGroup.border": "#E5E5E5",
+		"editorGroup.dropBackground": "#2E80FF26",
+		"tab.activeBackground": "#E5E5E5",
+		"tab.activeForeground": "#000000",
+		"tab.activeBorderTop": "#2E80FF",
+		"tab.unfocusedActiveBackground": "#E5E5E5",
+		"tab.unfocusedActiveForeground": "#393939",
+		"tab.unfocusedActiveBorderTop": "#2E80FF80",
+		"tab.inactiveBackground": "#F3F3F3",
+		"tab.inactiveForeground": "#39393999",
+		"tab.hoverBackground": "#E3EAF4",
+		"tab.hoverForeground": "#1D1D1D",
+		"tab.border": "#FAFAFA",
+		"tab.lastPinnedBorder": "#2E80FF80",
+		"tab.selectedBackground": "#E5E5E5",
+		"tab.selectedForeground": "#000000",
+		"tab.selectedBorderTop": "#2E80FF",
+		"breadcrumb.background": "#E5E5E5",
+		"breadcrumb.foreground": "#393939B3",
+		"breadcrumb.focusForeground": "#1D1D1D",
+		"breadcrumb.activeSelectionForeground": "#2E80FF",
+		"breadcrumbPicker.background": "#E5E5E5",
+
+		"editor.background": "#FFFFFF",
+		"editor.foreground": "#393939",
+		"editorCursor.foreground": "#000000",
+		"editorCursor.background": "#FFFFFF",
+		"editor.lineHighlightBackground": "#00000012",
+		"editor.lineHighlightBorder": "#00000000",
+		"editor.selectionBackground": "#2E80FF66",
+		"editor.inactiveSelectionBackground": "#2E80FF33",
+		"editor.selectionHighlightBackground": "#00000012",
+		"editor.wordHighlightBackground": "#00000012",
+		"editor.wordHighlightStrongBackground": "#00000024",
+		"editor.wordHighlightTextBackground": "#00000012",
+		"editor.findMatchBackground": "#2E80FF66",
+		"editor.findMatchBorder": "#0066FF",
+		"editor.findMatchHighlightBackground": "#00000012",
+		"editor.findMatchHighlightBorder": "#0066FF61",
+		"editor.findRangeHighlightBackground": "#0000000D",
+		"editor.rangeHighlightBackground": "#0000000D",
+		"editor.hoverHighlightBackground": "#2E80FF26",
+		"editor.foldBackground": "#AD75C433",
+		"editor.foldPlaceholderForeground": "#39393980",
+		"editor.linkedEditingBackground": "#2E80FF26",
+		"editor.stackFrameHighlightBackground": "#FAE34533",
+		"editor.focusedStackFrameHighlightBackground": "#FAE3454D",
+		"editorLink.activeForeground": "#2E80FF",
+		"editorLineNumber.foreground": "#408C40",
+		"editorLineNumber.activeForeground": "#006600",
+		"editorLineNumber.dimmedForeground": "#898989",
+		"editorIndentGuide.background1": "#00000012",
+		"editorIndentGuide.activeBackground1": "#00000033",
+		"editorWhitespace.foreground": "#0000001A",
+		"editorRuler.foreground": "#E5E5E5",
+		"editorCodeLens.foreground": "#39393980",
+		"editorBracketMatch.background": "#00000012",
+		"editorBracketMatch.border": "#00009C80",
+		"editorBracketHighlight.foreground1": "#00009C",
+		"editorBracketHighlight.foreground2": "#00009C",
+		"editorBracketHighlight.foreground3": "#00009C",
+		"editorBracketHighlight.foreground4": "#00009C",
+		"editorBracketHighlight.foreground5": "#00009C",
+		"editorBracketHighlight.foreground6": "#00009C",
+		"editorBracketHighlight.unexpectedBracket.foreground": "#CC3838",
+		"editorBracketPairGuide.activeBackground1": "#00009C66",
+		"editorUnnecessaryCode.opacity": "#00000099",
+		"editorInlayHint.background": "#F3F3F3",
+		"editorInlayHint.foreground": "#39393999",
+		"editorGhostText.foreground": "#39393966",
+		"editorStickyScroll.background": "#FFFFFF",
+		"editorStickyScroll.shadow": "#0000004D",
+		"editorStickyScrollHover.background": "#E3EAF4",
+
+		"editorError.foreground": "#CC3838",
+		"editorWarning.foreground": "#D18F1A",
+		"editorInfo.foreground": "#2E80FF",
+		"editorHint.foreground": "#4B9D53",
+		"problemsErrorIcon.foreground": "#CC3838",
+		"problemsWarningIcon.foreground": "#D18F1A",
+		"problemsInfoIcon.foreground": "#2E80FF",
+
+		"editorGutter.background": "#FFFFFF",
+		"editorGutter.addedBackground": "#4B9D53",
+		"editorGutter.modifiedBackground": "#2E80FF",
+		"editorGutter.deletedBackground": "#CC3838",
+		"editorGutter.foldingControlForeground": "#00000045",
+		"editorOverviewRuler.border": "#00000000",
+		"editorOverviewRuler.errorForeground": "#CC3838",
+		"editorOverviewRuler.warningForeground": "#D18F1A",
+		"editorOverviewRuler.infoForeground": "#2E80FF",
+		"editorOverviewRuler.addedForeground": "#4B9D5399",
+		"editorOverviewRuler.modifiedForeground": "#2E80FF99",
+		"editorOverviewRuler.deletedForeground": "#CC383899",
+		"editorOverviewRuler.findMatchForeground": "#0066FF",
+		"editorOverviewRuler.selectionHighlightForeground": "#00000040",
+		"editorOverviewRuler.bracketMatchForeground": "#00009C",
+
+		"minimap.background": "#FFFFFF",
+		"minimap.errorHighlight": "#CC3838",
+		"minimap.warningHighlight": "#D18F1A",
+		"minimap.findMatchHighlight": "#0066FF",
+		"minimap.selectionHighlight": "#2E80FF66",
+		"minimapSlider.background": "#00000012",
+		"minimapSlider.hoverBackground": "#0000001F",
+		"minimapSlider.activeBackground": "#0000002E",
+		"minimapGutter.addedBackground": "#4B9D53",
+		"minimapGutter.modifiedBackground": "#2E80FF",
+		"minimapGutter.deletedBackground": "#CC3838",
+
+		"scrollbar.shadow": "#00000000",
+		"scrollbarSlider.background": "#39393933",
+		"scrollbarSlider.hoverBackground": "#39393959",
+		"scrollbarSlider.activeBackground": "#2E80FF99",
+
+		"editorWidget.background": "#E5E5E5",
+		"editorWidget.foreground": "#1D1D1D",
+		"editorWidget.border": "#FAFAFA",
+		"editorWidget.resizeBorder": "#2E80FF",
+		"editorSuggestWidget.background": "#E5E5E5",
+		"editorSuggestWidget.border": "#FAFAFA",
+		"editorSuggestWidget.foreground": "#393939",
+		"editorSuggestWidget.highlightForeground": "#2E80FF",
+		"editorSuggestWidget.focusHighlightForeground": "#2566CC",
+		"editorSuggestWidget.selectedBackground": "#CCCCCC",
+		"editorSuggestWidget.selectedForeground": "#000000",
+		"editorHoverWidget.background": "#FFFFFF",
+		"editorHoverWidget.foreground": "#393939",
+		"editorHoverWidget.border": "#E5E5E5",
+		"editorHoverWidget.statusBarBackground": "#FFFFFF",
+		"editorMarkerNavigation.background": "#F3F3F3",
+		"editorMarkerNavigationError.background": "#CC3838",
+		"editorMarkerNavigationWarning.background": "#D18F1A",
+		"editorMarkerNavigationInfo.background": "#2E80FF",
+		"debugExceptionWidget.background": "#F3F3F3",
+		"debugExceptionWidget.border": "#CC3838",
+
+		"peekView.border": "#2E80FF",
+		"peekViewTitle.background": "#E5E5E5",
+		"peekViewTitleLabel.foreground": "#000000",
+		"peekViewTitleDescription.foreground": "#393939B3",
+		"peekViewEditor.background": "#F7F7F7",
+		"peekViewEditorGutter.background": "#F7F7F7",
+		"peekViewEditor.matchHighlightBackground": "#2E80FF4D",
+		"peekViewResult.background": "#F3F3F3",
+		"peekViewResult.fileForeground": "#1D1D1D",
+		"peekViewResult.lineForeground": "#393939B3",
+		"peekViewResult.matchHighlightBackground": "#2E80FF4D",
+		"peekViewResult.selectionBackground": "#BDD3F6",
+		"peekViewResult.selectionForeground": "#000000",
+
+		"diffEditor.insertedTextBackground": "#4B9D5326",
+		"diffEditor.removedTextBackground": "#CC383826",
+		"diffEditor.insertedLineBackground": "#4B9D5314",
+		"diffEditor.removedLineBackground": "#CC383814",
+		"diffEditor.diagonalFill": "#00000012",
+		"diffEditorGutter.insertedLineBackground": "#4B9D5326",
+		"diffEditorGutter.removedLineBackground": "#CC383826",
+		"merge.currentHeaderBackground": "#4B9D5359",
+		"merge.currentContentBackground": "#4B9D5326",
+		"merge.incomingHeaderBackground": "#2E80FF59",
+		"merge.incomingContentBackground": "#2E80FF26",
+
+		"input.background": "#F3F3F3",
+		"input.foreground": "#1D1D1D",
+		"input.border": "#00000000",
+		"input.placeholderForeground": "#00000099",
+		"inputOption.activeBackground": "#2E80FF40",
+		"inputOption.activeBorder": "#2E80FF",
+		"inputOption.activeForeground": "#000000",
+		"inputValidation.errorBackground": "#EEDDDD",
+		"inputValidation.errorBorder": "#CC3838",
+		"inputValidation.warningBackground": "#EFE7D9",
+		"inputValidation.warningBorder": "#D18F1A",
+		"inputValidation.infoBackground": "#DBE5F4",
+		"inputValidation.infoBorder": "#2E80FF",
+		"dropdown.background": "#E5E5E5",
+		"dropdown.listBackground": "#E5E5E5",
+		"dropdown.foreground": "#1D1D1D",
+		"dropdown.border": "#00000000",
+		"checkbox.background": "#F3F3F3",
+		"checkbox.border": "#00000000",
+		"checkbox.foreground": "#2E80FF",
+		"settings.focusedRowBackground": "#C0D6F980",
+		"settings.focusedRowBorder": "#00000000",
+		"settings.rowHoverBackground": "#E3EAF480",
+		"settings.headerForeground": "#1D1D1D",
+		"settings.modifiedItemIndicator": "#2E80FF",
+		"settings.checkboxBackground": "#F3F3F3",
+		"settings.checkboxBorder": "#00000000",
+		"settings.dropdownBackground": "#E5E5E5",
+		"settings.textInputBackground": "#F3F3F3",
+		"settings.numberInputBackground": "#F3F3F3",
+		"keybindingLabel.background": "#F3F3F3",
+		"keybindingLabel.foreground": "#1D1D1D",
+		"keybindingLabel.border": "#E5E5E5",
+		"keybindingLabel.bottomBorder": "#FAFAFA",
+
+		"button.background": "#2566CC",
+		"button.foreground": "#FFFFFF",
+		"button.hoverBackground": "#2E80FF",
+		"button.secondaryBackground": "#E5E5E5",
+		"button.secondaryForeground": "#393939",
+		"button.secondaryHoverBackground": "#CCCCCC",
+		"button.separator": "#00000040",
+		"badge.background": "#F9F9F9",
+		"badge.foreground": "#393939",
+		"progressBar.background": "#2E80FF",
+
+		"quickInput.background": "#F7F7F7",
+		"quickInput.foreground": "#1D1D1D",
+		"quickInputTitle.background": "#E5E5E5",
+		"quickInputList.focusBackground": "#C0D6F9",
+		"quickInputList.focusForeground": "#000000",
+		"pickerGroup.foreground": "#2E80FF",
+		"pickerGroup.border": "#E5E5E5",
+
+		"panel.background": "#F3F3F3",
+		"panel.border": "#E5E5E5",
+		"panelTitle.activeForeground": "#000000",
+		"panelTitle.activeBorder": "#2E80FF",
+		"panelTitle.inactiveForeground": "#39393999",
+		"panelInput.border": "#E5E5E5",
+		"panelSection.border": "#E5E5E5",
+		"panelSectionHeader.background": "#E5E5E5",
+		"outputView.background": "#F3F3F3",
+
+		"statusBar.background": "#E5E5E5",
+		"statusBar.foreground": "#393939",
+		"statusBar.border": "#00000000",
+		"statusBar.noFolderBackground": "#E5E5E5",
+		"statusBar.debuggingBackground": "#2566CC",
+		"statusBar.debuggingForeground": "#FFFFFF",
+		"statusBarItem.hoverBackground": "#CCCCCC",
+		"statusBarItem.activeBackground": "#00000024",
+		"statusBarItem.remoteBackground": "#2566CC",
+		"statusBarItem.remoteForeground": "#FFFFFF",
+		"statusBarItem.errorBackground": "#CC3838",
+		"statusBarItem.errorForeground": "#FFFFFF",
+		"statusBarItem.warningBackground": "#D18F1A",
+		"statusBarItem.warningForeground": "#FFFFFF",
+		"statusBarItem.prominentBackground": "#BDD3F6",
+
+		"notifications.background": "#F3F3F3",
+		"notifications.foreground": "#393939",
+		"notifications.border": "#E5E5E5",
+		"notificationCenterHeader.background": "#E5E5E5",
+		"notificationCenterHeader.foreground": "#1D1D1D",
+		"notificationLink.foreground": "#2E80FF",
+		"notificationsErrorIcon.foreground": "#CC3838",
+		"notificationsWarningIcon.foreground": "#D18F1A",
+		"notificationsInfoIcon.foreground": "#2E80FF",
+		"notificationToast.border": "#E5E5E5",
+
+		"debugToolBar.background": "#F3F3F3",
+		"debugIcon.breakpointForeground": "#CC3838",
+		"debugIcon.breakpointDisabledForeground": "#CC383880",
+		"debugIcon.breakpointUnverifiedForeground": "#BF6308",
+		"debugIcon.breakpointCurrentStackframeForeground": "#FAE345",
+		"debugIcon.breakpointStackframeForeground": "#FAE345",
+		"debugIcon.startForeground": "#4B9D53",
+		"debugIcon.continueForeground": "#2E80FF",
+		"debugIcon.pauseForeground": "#2E80FF",
+		"debugIcon.stopForeground": "#CC3838",
+		"debugIcon.restartForeground": "#009933",
+		"debugIcon.stepOverForeground": "#2E80FF",
+		"debugIcon.stepIntoForeground": "#2E80FF",
+		"debugIcon.stepOutForeground": "#2E80FF",
+		"debugTokenExpression.name": "#0066AD",
+		"debugTokenExpression.value": "#393939",
+		"debugTokenExpression.string": "#996B00",
+		"debugTokenExpression.number": "#008C47",
+		"debugTokenExpression.boolean": "#E62282",
+		"debugTokenExpression.error": "#CC3838",
+		"debugConsole.infoForeground": "#2E80FF",
+		"debugConsole.warningForeground": "#D18F1A",
+		"debugConsole.errorForeground": "#CC3838",
+		"debugConsole.sourceForeground": "#393939",
+		"debugConsoleInputIcon.foreground": "#2E80FF",
+
+		"terminal.background": "#FFFFFF",
+		"terminal.foreground": "#393939",
+		"terminal.selectionBackground": "#2E80FF66",
+		"terminalCursor.foreground": "#000000",
+		"terminal.ansiBlack": "#393939",
+		"terminal.ansiRed": "#CC3838",
+		"terminal.ansiGreen": "#4B9D53",
+		"terminal.ansiYellow": "#D18F1A",
+		"terminal.ansiBlue": "#0039E6",
+		"terminal.ansiMagenta": "#BD1FCC",
+		"terminal.ansiCyan": "#009999",
+		"terminal.ansiWhite": "#A1A1A1",
+		"terminal.ansiBrightBlack": "#898989",
+		"terminal.ansiBrightRed": "#E62282",
+		"terminal.ansiBrightGreen": "#009933",
+		"terminal.ansiBrightYellow": "#996B00",
+		"terminal.ansiBrightBlue": "#00009C",
+		"terminal.ansiBrightMagenta": "#5C2EB8",
+		"terminal.ansiBrightCyan": "#008C47",
+		"terminal.ansiBrightWhite": "#FFFFFF",
+		"terminalCommandDecoration.successBackground": "#4B9D53",
+		"terminalCommandDecoration.errorBackground": "#CC3838",
+		"terminalCommandDecoration.defaultBackground": "#39393980",
+
+		"gitDecoration.addedResourceForeground": "#4B9D53",
+		"gitDecoration.modifiedResourceForeground": "#2E80FF",
+		"gitDecoration.deletedResourceForeground": "#CC3838",
+		"gitDecoration.renamedResourceForeground": "#009933",
+		"gitDecoration.untrackedResourceForeground": "#4B9D53",
+		"gitDecoration.ignoredResourceForeground": "#39393966",
+		"gitDecoration.conflictingResourceForeground": "#CC5E00",
+		"gitDecoration.stageModifiedResourceForeground": "#2E80FF",
+		"gitDecoration.stageDeletedResourceForeground": "#CC3838",
+		"gitDecoration.submoduleResourceForeground": "#5C2EB8",
+
+		"welcomePage.tileBackground": "#F3F3F3",
+		"welcomePage.tileHoverBackground": "#E3EAF4",
+		"walkThrough.embeddedEditorBackground": "#FFFFFF",
+		"chat.requestBackground": "#F3F3F3",
+		"chat.slashCommandBackground": "#BDD3F6",
+		"chat.slashCommandForeground": "#FFFFFF",
+		"symbolIcon.classForeground": "#2E7366",
+		"symbolIcon.structForeground": "#2E7366",
+		"symbolIcon.interfaceForeground": "#2E7366",
+		"symbolIcon.enumeratorForeground": "#2E7366",
+		"symbolIcon.enumeratorMemberForeground": "#0066AD",
+		"symbolIcon.functionForeground": "#009999",
+		"symbolIcon.methodForeground": "#009999",
+		"symbolIcon.constructorForeground": "#009999",
+		"symbolIcon.eventForeground": "#CC5E00",
+		"symbolIcon.fieldForeground": "#0066AD",
+		"symbolIcon.propertyForeground": "#0066AD",
+		"symbolIcon.variableForeground": "#393939",
+		"symbolIcon.constantForeground": "#008C47",
+		"symbolIcon.keywordForeground": "#E62282",
+		"symbolIcon.namespaceForeground": "#1C8C66",
+		"symbolIcon.moduleForeground": "#1C8C66",
+		"symbolIcon.stringForeground": "#996B00",
+		"symbolIcon.numberForeground": "#008C47",
+		"symbolIcon.booleanForeground": "#E62282",
+		"symbolIcon.typeParameterForeground": "#009933",
+		"symbolIcon.operatorForeground": "#00009C"
+	},
+	"tokenColors": [
+		// ── Base ──────────────────────────────────────────────────────────────
+		{
+			"name": "Comment",
+			"scope": ["comment", "punctuation.definition.comment"],
+			"settings": { "foreground": "#898989" }
+		},
+		{
+			"name": "Doc comment (Godot doc_comment_color)",
+			"scope": [
+				"comment.block.documentation",
+				"comment.line.documentation",
+				"comment.line.double-slash.documentation",
+				"comment.line.triple-slash",
+				"comment.block.javadoc",
+				"comment.block.jsdoc",
+				"comment.line.documentation punctuation.definition.comment",
+				"comment.block.documentation punctuation.definition.comment",
+				"string.quoted.docstring",
+				"string.quoted.docstring punctuation.definition.string"
+			],
+			"settings": { "foreground": "#676794" }
+		},
+		{
+			"name": "Doc comment tags (@param, <summary>)",
+			"scope": [
+				"comment.block.documentation storage.type",
+				"comment.block.documentation keyword",
+				"comment.block.documentation entity.name.tag",
+				"comment.block.documentation punctuation.definition.tag",
+				"comment.block.javadoc storage.type",
+				"comment.block.javadoc keyword",
+				"comment.line.triple-slash entity.name.tag",
+				"comment.line.documentation entity.name.tag",
+				"comment.line.documentation punctuation.definition.tag",
+				"comment.line.documentation entity.other.attribute-name",
+				"comment.block.documentation variable",
+				"comment.block.documentation entity.name.type",
+				"comment.block.javadoc variable"
+			],
+			"settings": { "foreground": "#262666" }
+		},
+		{
+			"name": "Comment markers (TODO / FIXME)",
+			"scope": ["keyword.codetag.notation", "comment keyword.codetag", "comment storage.type.class.todo"],
+			"settings": { "foreground": "#BF6308" }
+		},
+		{
+			"name": "Text / variables (Godot text_color)",
+			"scope": [
+				"variable",
+				"variable.parameter",
+				"variable.other",
+				"variable.other.readwrite",
+				"variable.other.constant",
+				"variable.other.enummember",
+				"entity.name.variable",
+				"meta.definition.variable",
+				"punctuation.definition.variable",
+				"string constant.other.placeholder"
+			],
+			"settings": { "foreground": "#393939" }
+		},
+		{
+			"name": "Symbols, operators & punctuation (Godot symbol_color)",
+			"scope": [
+				"punctuation",
+				"keyword.operator",
+				"meta.brace",
+				"meta.delimiter",
+				"punctuation.separator",
+				"punctuation.terminator",
+				"punctuation.accessor",
+				"punctuation.section",
+				"punctuation.definition.tag",
+				"storage.type.function.arrow",
+				"keyword.operator.arrow",
+				"keyword.operator.type.annotation",
+				"keyword.operator.optional",
+				"keyword.operator.rest",
+				"keyword.operator.spread"
+			],
+			"settings": { "foreground": "#00009C" }
+		},
+
+		// ── Keywords ──────────────────────────────────────────────────────────
+		{
+			"name": "Keyword (Godot keyword_color)",
+			"scope": [
+				"keyword",
+				"storage",
+				"storage.type",
+				"storage.modifier",
+				"keyword.control.import",
+				"keyword.control.export",
+				"keyword.control.from",
+				"keyword.control.as",
+				"keyword.control.default",
+				"keyword.control.new",
+				"keyword.control.at-rule",
+				"keyword.control.directive.use",
+				"keyword.operator.new",
+				"keyword.operator.expression",
+				"keyword.operator.wordlike",
+				"keyword.operator.word",
+				"keyword.operator.logical.python",
+				"keyword.operator.and",
+				"keyword.operator.or",
+				"keyword.operator.not",
+				"keyword.operator.in",
+				"keyword.operator.is",
+				"keyword.operator.instanceof",
+				"keyword.operator.typeof",
+				"keyword.operator.delete",
+				"keyword.operator.void",
+				"keyword.operator.sizeof",
+				"keyword.operator.alignof",
+				"keyword.operator.cast",
+				"keyword.operator.borrow.and.rust",
+				"keyword.other.using",
+				"keyword.other.namespace",
+				"keyword.other.class",
+				"keyword.other.struct",
+				"keyword.other.fn",
+				"keyword.declaration",
+				"keyword.function",
+				"keyword.local",
+				"keyword.type",
+				"storage.type.class",
+				"storage.type.function",
+				"storage.type.struct",
+				"storage.type.enum",
+				"storage.type.interface",
+				"storage.type.trait",
+				"storage.type.impl",
+				"storage.type.module",
+				"storage.type.namespace",
+				"storage.type.type",
+				"storage.type.var",
+				"storage.type.let",
+				"storage.type.const",
+				"meta.import keyword",
+				"variable.language",
+				"variable.language.this",
+				"variable.language.self",
+				"variable.language.super",
+				"variable.language.special.self",
+				"variable.parameter.function.language.special.self",
+				"support.variable.self",
+				"keyword.other.this",
+				"constant.language",
+				"constant.language.boolean",
+				"constant.language.null",
+				"constant.language.undefined",
+				"constant.language.nil",
+				"constant.language.none",
+				"constant.language.literal",
+				"support.constant.language"
+			],
+			"settings": { "foreground": "#E62282" }
+		},
+		{
+			"name": "Control flow keyword (Godot control_flow_keyword_color)",
+			"scope": [
+				"keyword.control",
+				"keyword.control.flow",
+				"keyword.control.conditional",
+				"keyword.control.loop",
+				"keyword.control.trycatch",
+				"keyword.control.exception",
+				"keyword.control.switch",
+				"keyword.control.case",
+				"keyword.control.return",
+				"keyword.control.yield",
+				"keyword.control.await",
+				"keyword.control.goto",
+				"keyword.control.repeat",
+				"keyword.control.while",
+				"keyword.control.for",
+				"keyword.control.if",
+				"keyword.control.else",
+				"keyword.control.do",
+				"keyword.control.then",
+				"keyword.control.end",
+				"keyword.control.break",
+				"keyword.control.continue",
+				"keyword.control.pass",
+				"keyword.control.match",
+				"keyword.control.when",
+				"keyword.control.throw",
+				"keyword.control.try",
+				"keyword.control.catch",
+				"keyword.control.finally",
+				"keyword.control.defer",
+				"keyword.control.go",
+				"keyword.control.select",
+				"keyword.control.guard",
+				"keyword.control.unless",
+				"keyword.control.elif",
+				"keyword.control.elsif",
+				"keyword.control.elseif",
+				"keyword.other.await",
+				"keyword.control.async",
+				"keyword.operator.await",
+				"keyword.control.ternary",
+				"keyword.other.unsafe"
+			],
+			"settings": { "foreground": "#BD1FCC" }
+		},
+		{
+			"name": "Preprocessor & directives (Godot annotation_color)",
+			"scope": [
+				"keyword.control.directive",
+				"keyword.preprocessor",
+				"keyword.other.preprocessor",
+				"meta.preprocessor keyword",
+				"punctuation.definition.directive",
+				"punctuation.definition.preprocessor",
+				"meta.preprocessor punctuation.definition",
+				"keyword.control.import.include",
+				"keyword.directive",
+				"meta.preprocessor.pragma",
+				"entity.name.function.preprocessor.pragma",
+				"keyword.control.pragma"
+			],
+			"settings": { "foreground": "#CC5E00" }
+		},
+
+		// ── Types ─────────────────────────────────────────────────────────────
+		{
+			"name": "User types (Godot user_type_color)",
+			"scope": [
+				"entity.name.type",
+				"entity.name.class",
+				"entity.name.struct",
+				"entity.name.enum",
+				"entity.name.interface",
+				"entity.name.trait",
+				"entity.name.union",
+				"entity.name.type.class",
+				"entity.name.type.interface",
+				"entity.name.type.enum",
+				"entity.name.type.struct",
+				"entity.name.type.alias",
+				"entity.name.type.module",
+				"entity.name.namespace",
+				"entity.name.module",
+				"entity.name.package",
+				"entity.other.inherited-class",
+				"entity.name.scope-resolution",
+				"meta.type.name",
+				"storage.type.class.jsdoc",
+				"support.other.namespace",
+				"support.other.namespace.use",
+				"meta.use entity.name.namespace",
+				"storage.modifier.import",
+				"storage.modifier.package",
+				"new.expr meta.function-call entity.name.function",
+				"new.expr entity.name.type"
+			],
+			"settings": { "foreground": "#009933" }
+		},
+		{
+			"name": "Engine / library types (Godot engine_type_color)",
+			"scope": [
+				"support.class",
+				"support.type",
+				"support.type.object",
+				"support.class.library",
+				"support.class.builtin",
+				"entity.name.type.class.gdscript",
+				"entity.name.type.class.library",
+				"entity.other.inherited-class.gdscript",
+				"support.type.exception",
+				"support.type.sys-types",
+				"support.type.posix-reserved",
+				"support.type.posix-reserved.c",
+				"support.type.posix-reserved.pthread.c",
+				"support.type.stdint",
+				"support.class.component",
+				"support.class.dom",
+				"storage.type.powershell"
+			],
+			"settings": { "foreground": "#1C8C66" }
+		},
+		{
+			"name": "Built-in / primitive types (Godot base_type_color)",
+			"scope": [
+				"entity.name.type.class.builtin",
+				"entity.name.type.primitive",
+				"entity.name.type.numeric",
+				"entity.name.type.builtin",
+				"storage.type.primitive",
+				"storage.type.built-in",
+				"storage.type.built-in.primitive",
+				"storage.type.numeric",
+				"storage.type.string",
+				"storage.type.boolean",
+				"storage.type.byte",
+				"storage.type.rune",
+				"storage.type.error",
+				"storage.type.uintptr",
+				"storage.type.char",
+				"storage.type.basic",
+				"storage.type.scalar",
+				"storage.type.vector",
+				"storage.type.matrix",
+				"storage.type.sampler",
+				"storage.type.texture",
+				"storage.type.void",
+				"storage.type.object.array",
+				"storage.type.generic.java",
+				"storage.type.token.java",
+				"support.type.primitive",
+				"support.type.builtin",
+				"support.type.built-in",
+				"support.type.python",
+				"support.type.swift",
+				"support.type.sql",
+				"support.class.builtin.js",
+				"keyword.type.int",
+				"keyword.type.uint",
+				"keyword.type.long",
+				"keyword.type.ulong",
+				"keyword.type.short",
+				"keyword.type.ushort",
+				"keyword.type.byte",
+				"keyword.type.sbyte",
+				"keyword.type.char",
+				"keyword.type.float",
+				"keyword.type.double",
+				"keyword.type.decimal",
+				"keyword.type.bool",
+				"keyword.type.string",
+				"keyword.type.object",
+				"keyword.type.void",
+				"keyword.type.dynamic",
+				"keyword.type.nint",
+				"keyword.type.nuint",
+				"keyword.type.cs",
+				"storage.type.cs",
+				"storage.type.sql",
+				"storage.type.dart",
+				"storage.type.primitive.dart",
+				"storage.type.zig",
+				"storage.type.kotlin",
+				"support.type.primitive.kotlin",
+				"storage.type.php",
+				"keyword.other.type.php",
+				"support.type.primitive.ts",
+				"support.type.primitive.tsx",
+				"entity.name.type.gdshader",
+				"support.type.glsl",
+				"storage.type.glsl",
+				"storage.type.hlsl",
+				"storage.type.basic.hlsl",
+				"storage.type.object.hlsl",
+				"support.type.builtin.haskell"
+			],
+			"settings": { "foreground": "#009933" }
+		},
+		{
+			"name": "Type parameters & generics",
+			"scope": [
+				"entity.name.type.parameter",
+				"entity.name.type.type-parameter",
+				"meta.type.parameters entity.name.type",
+				"storage.type.generic",
+				"variable.type.parameter"
+			],
+			"settings": { "foreground": "#009933" }
+		},
+
+		// ── Functions ─────────────────────────────────────────────────────────
+		{
+			"name": "Function definition (Godot function_definition_color)",
+			"scope": [
+				"entity.name.function",
+				"entity.name.method",
+				"meta.definition.function entity.name.function",
+				"meta.definition.method entity.name.function",
+				"meta.function entity.name.function",
+				"entity.name.function.member",
+				"entity.name.function.constructor",
+				"entity.name.function.destructor",
+				"entity.name.function.target.makefile",
+				"meta.function.gdscript entity.name.function.gdscript"
+			],
+			"settings": { "foreground": "#009999" }
+		},
+		{
+			"name": "Function call (Godot function_color)",
+			"scope": [
+				"variable.function",
+				"support.function",
+				"meta.function-call entity.name.function",
+				"meta.function-call.generic",
+				"meta.function-call.gdscript entity.name.function.gdscript",
+				"entity.name.function.call",
+				"entity.name.function.member.call",
+				"meta.method-call entity.name.function",
+				"meta.method-call variable.function",
+				"meta.function-call.method entity.name.function",
+				"meta.function.call entity.name.function",
+				"meta.call entity.name.function",
+				"entity.name.function.other.gdscript",
+				"meta.method.call entity.name.function",
+				"entity.name.function-call",
+				"support.function.any-method",
+				"meta.function-call.object entity.name.function",
+				"meta.function-call.static entity.name.function",
+				"entity.name.command",
+				"support.function.target.PHONY.makefile"
+			],
+			"settings": { "foreground": "#0039E6" }
+		},
+		{
+			"name": "Global / built-in functions (Godot global_function_color)",
+			"scope": [
+				"support.function.builtin",
+				"support.function.built-in",
+				"support.function.misc",
+				"support.function.magic",
+				"support.function.aggregate",
+				"support.function.scalar",
+				"support.function.math",
+				"support.function.string",
+				"support.function.construct",
+				"support.function.kernel",
+				"support.function.core",
+				"support.function.std",
+				"support.function.go",
+				"support.function.swift",
+				"support.function.r",
+				"support.function.prelude",
+				"support.function.cmdlet",
+				"support.function.shell",
+				"support.function.builtin.shell",
+				"support.function.builtin.lua",
+				"support.function.library",
+				"support.function.library.lua",
+				"support.function.glsl",
+				"support.function.hlsl",
+				"support.function.gdshader",
+				"support.function.misc.css",
+				"support.function.transform.css",
+				"support.function.gradient.css",
+				"support.function.url.css",
+				"support.function.calc.css",
+				"support.function.var.css",
+				"support.function.misc.scss",
+				"support.function.name.sass",
+				"support.function.dockerfile",
+				"entity.name.function.macro",
+				"support.macro",
+				"entity.name.function.preprocessor",
+				"entity.name.function.support.builtin",
+				"keyword.other.special-method.dockerfile.builtin",
+				"variable.language.cmd",
+				"keyword.command.batchfile"
+			],
+			"settings": { "foreground": "#5C2EB8" }
+		},
+
+		// ── Members ───────────────────────────────────────────────────────────
+		{
+			"name": "Member variables & properties (Godot member_variable_color)",
+			"scope": [
+				"variable.other.property",
+				"variable.other.object.property",
+				"variable.other.member",
+				"variable.other.field",
+				"variable.object.property",
+				"variable.other.instance",
+				"variable.other.class",
+				"variable.other.property.gdscript",
+				"constant.language.gdscript",
+				"support.variable.property",
+				"support.variable.property.dom",
+				"entity.name.variable.field",
+				"entity.name.variable.property",
+				"entity.name.variable.member",
+				"entity.name.variable.enum-member",
+				"entity.name.field",
+				"entity.name.property",
+				"entity.other.attribute-name",
+				"meta.property.object",
+				"meta.object-literal.key",
+				"meta.object-literal.key string",
+				"variable.other.object-literal.key",
+				"support.type.property-name",
+				"entity.name.tag.yaml",
+				"support.type.property-name.toml",
+				"variable.other.key.toml",
+				"keyword.other.definition.ini",
+				"variable.other.declaration-specifier.gdresource",
+				"variable.other.readwrite.instance",
+				"variable.other.readwrite.class",
+				"variable.other.readwrite.global",
+				"punctuation.definition.variable.ruby",
+				"variable.other.normal.shell",
+				"punctuation.definition.variable.shell",
+				"variable.other.global",
+				"variable.other.global.php",
+				"variable.other.env",
+				"variable.other.makefile"
+			],
+			"settings": { "foreground": "#0066AD" }
+		},
+
+		// ── Literals ──────────────────────────────────────────────────────────
+		{
+			"name": "String (Godot string_color)",
+			"scope": [
+				"string",
+				"punctuation.definition.string",
+				"punctuation.definition.char",
+				"string.quoted",
+				"string.template",
+				"string.unquoted",
+				"string.other",
+				"markup.inline.raw.string",
+				"meta.embedded.assembly"
+			],
+			"settings": { "foreground": "#996B00" }
+		},
+		{
+			"name": "Escapes, placeholders & interpolation (Godot string_name_color)",
+			"scope": [
+				"constant.character.escape",
+				"constant.character.format",
+				"constant.other.placeholder",
+				"constant.character.format.placeholder",
+				"constant.character.string.escape",
+				"constant.character.entity",
+				"constant.character.character-class",
+				"string.interpolated constant.character.escape",
+				"punctuation.definition.template-expression",
+				"punctuation.section.interpolation",
+				"punctuation.section.embedded",
+				"punctuation.definition.interpolation",
+				"punctuation.section.template-expression",
+				"meta.template.expression punctuation.definition",
+				"punctuation.definition.string.interpolated",
+				"storage.type.format",
+				"meta.format"
+			],
+			"settings": { "foreground": "#CC8F73" }
+		},
+		{
+			"name": "Regular expressions (Godot node_path_color)",
+			"scope": ["string.regexp", "constant.regexp", "string.regexp keyword", "string.regexp punctuation"],
+			"settings": { "foreground": "#2E8C00" }
+		},
+		{
+			"name": "Number & constants (Godot number_color)",
+			"scope": [
+				"constant.numeric",
+				"constant.character",
+				"constant.other.color",
+				"constant.other.symbol",
+				"constant.other.key",
+				"constant.other.unit",
+				"constant.other.timestamp",
+				"constant.other.date",
+				"constant.other.time",
+				"constant.other.datetime",
+				"keyword.other.unit",
+				"keyword.other.suffix",
+				"storage.type.number",
+				"storage.type.numeric.bigint",
+				"support.constant",
+				"support.constant.property-value",
+				"support.constant.font-name",
+				"support.constant.color",
+				"support.constant.media",
+				"support.constant.math",
+				"support.constant.property.math",
+				"support.constant.core",
+				"support.constant.std",
+				"support.constant.ext",
+				"support.constant.builtin",
+				"constant.other.php",
+				"constant.other.class.php",
+				"constant.other.enum",
+				"constant.language.symbol",
+				"constant.other.symbol.ruby",
+				"constant.language.symbol.ruby",
+				"variable.other.constant.elixir",
+				"punctuation.definition.constant",
+				"constant.character.numeric",
+				"constant.other.caps",
+				"constant.other.gdshader",
+				"support.constant.dockerfile",
+				"constant.other.character-class"
+			],
+			"settings": { "foreground": "#008C47" }
+		},
+		{
+			"name": "Language constants inside numbers (keep keyword colour)",
+			"scope": ["constant.language.boolean", "constant.language.null", "constant.language.undefined"],
+			"settings": { "foreground": "#E62282" }
+		},
+
+		// ── Annotations ───────────────────────────────────────────────────────
+		{
+			"name": "Annotations, decorators & attributes (Godot annotation_color)",
+			"scope": [
+				"meta.decorator",
+				"meta.decorator entity.name.function",
+				"meta.decorator meta.function-call entity.name.function",
+				"meta.decorator variable.other.readwrite",
+				"meta.decorator variable.other",
+				"meta.decorator punctuation.decorator",
+				"punctuation.decorator",
+				"entity.name.function.decorator",
+				"punctuation.definition.decorator",
+				"storage.type.annotation",
+				"punctuation.definition.annotation",
+				"meta.annotation storage.type",
+				"meta.annotation entity.name",
+				"entity.name.type.annotation",
+				"meta.attribute",
+				"meta.attribute.rust",
+				"meta.attribute entity.name.type",
+				"meta.attribute punctuation.definition",
+				"punctuation.definition.attribute",
+				"keyword.other.attribute",
+				"storage.modifier.attribute",
+				"storage.type.attribute",
+				"entity.other.attribute",
+				"support.attribute",
+				"meta.attribute-list",
+				"meta.attribute-specifier",
+				"punctuation.definition.attribute-list",
+				"keyword.other.documentation.attribute",
+				"keyword.other.compile-only",
+				"tag.decorator.js entity.name.tag",
+				"tag.decorator.js punctuation.definition.tag",
+				"entity.name.tag.directive",
+				"meta.attribute.directive",
+				"entity.name.function.decorator.gdscript",
+				"storage.modifier.annotation",
+				"support.function.attribute",
+				"entity.name.type.lifetime",
+				"punctuation.definition.lifetime",
+				"storage.modifier.lifetime",
+				"storage.type.attribute.swift",
+				"keyword.other.hash.ruby",
+				"meta.function.decorator"
+			],
+			"settings": { "foreground": "#CC5E00" }
+		},
+
+		// ── GDScript ──────────────────────────────────────────────────────────
+		{
+			"name": "GDScript: $Node / %UniqueNode references (Godot node_reference_color)",
+			"scope": [
+				"meta.literal.nodepath.bare.gdscript",
+				"meta.literal.nodepath.bare.gdscript constant.character.escape",
+				"meta.literal.nodepath.bare.gdscript keyword.control.flow"
+			],
+			"settings": { "foreground": "#008000" }
+		},
+		{
+			"name": "GDScript: ^\"NodePath\" / &\"StringName\" literals (Godot node_path_color)",
+			"scope": [
+				"meta.literal.nodepath.gdscript",
+				"meta.literal.nodepath.gdscript constant.character.escape",
+				"meta.literal.nodepath.gdscript variable.other.enummember",
+				"meta.literal.nodepath.gdscript keyword.control.flow",
+				"string.quoted.gdscript meta.literal.nodepath.gdscript"
+			],
+			"settings": { "foreground": "#2E8C00" }
+		},
+		{
+			"name": "GDScript: signal names (Godot shows these in member colour)",
+			"scope": ["meta.signal.gdscript entity.name.function.gdscript"],
+			"settings": { "foreground": "#0066AD" }
+		},
+		{
+			"name": "GDScript: class_name / extends targets",
+			"scope": ["entity.name.type.class.gdscript class.other.gdscript"],
+			"settings": { "foreground": "#2E7366" }
+		},
+		{
+			"name": "GDScript: region markers",
+			"scope": ["keyword.language.region.gdscript"],
+			"settings": { "foreground": "#898989" }
+		},
+		{
+			"name": "Godot resources (.tscn/.tres): section headers",
+			"scope": ["keyword.control.gdresource"],
+			"settings": { "foreground": "#E62282" }
+		},
+		{
+			"name": "Godot resources: res:// and uid:// paths",
+			"scope": ["support.function.any-method.gdresource"],
+			"settings": { "foreground": "#2E8C00" }
+		},
+		{
+			"name": "Godot resources: quoted names",
+			"scope": ["constant.character.escape.gdresource"],
+			"settings": { "foreground": "#996B00" }
+		},
+
+		// ── GDShader (matches Godot's shader editor) ─────────────────────────
+		{
+			"name": "GDShader: types and hints are keywords",
+			"scope": ["support.type.gdshader", "support.type.annotation.gdshader", "storage.modifier.gdshader"],
+			"settings": { "foreground": "#E62282" }
+		},
+		{
+			"name": "Shader built-ins (COLOR, UV, SV_POSITION) and render modes (Godot user_type_color)",
+			"scope": ["variable.language.gdshader", "entity.other.inherited-class.gdshader", "support.variable.semantic", "variable.language.glsl", "support.variable.glsl"],
+			"settings": { "foreground": "#2E7366" }
+		},
+		{
+			"name": "GDShader: functions",
+			"scope": ["entity.name.function.gdshader", "support.function.gdshader"],
+			"settings": { "foreground": "#0039E6" }
+		},
+		{
+			"name": "GDShader: preprocessor",
+			"scope": ["meta.preprocessor.gdshader", "keyword.control.preprocessor.gdshader", "keyword.preprocessor.gdshader"],
+			"settings": { "foreground": "#BD1FCC" }
+		},
+
+		// ── Markup: HTML / XML / JSX ─────────────────────────────────────────
+		{
+			"name": "HTML Attributes",
+			"scope": [
+				"text.html.basic entity.other.attribute-name.html",
+				"text.html.basic entity.other.attribute-name",
+				"entity.other.attribute-name.html"
+			],
+			"settings": { "fontStyle": "italic", "foreground": "#E62282" }
+		},
+		{
+			"name": "Tags",
+			"scope": ["entity.name.tag", "meta.tag.sgml", "meta.tag.sgml.doctype", "entity.name.tag.html", "entity.name.tag.xml", "entity.name.tag.localname"],
+			"settings": { "foreground": "#009933" }
+		},
+		{
+			"name": "Component tags (JSX/Vue/Svelte)",
+			"scope": [
+				"support.class.component",
+				"entity.name.tag.component",
+				"entity.name.tag.custom",
+				"entity.name.tag.tsx support.class.component",
+				"entity.name.tag.jsx support.class.component"
+			],
+			"settings": { "foreground": "#1C8C66" }
+		},
+		{
+			"name": "Tag punctuation",
+			"scope": [
+				"punctuation.definition.tag",
+				"punctuation.definition.tag.begin",
+				"punctuation.definition.tag.end",
+				"punctuation.definition.tag.html",
+				"punctuation.definition.tag.xml",
+				"meta.tag punctuation.separator.key-value"
+			],
+			"settings": { "foreground": "#00009C" }
+		},
+		{
+			"name": "Vue directives",
+			"scope": ["entity.other.attribute-name.vue", "entity.other.attribute-name.html.vue", "punctuation.attribute-shorthand"],
+			"settings": { "foreground": "#CC5E00" }
+		},
+		{
+			"name": "XML declarations & namespaces",
+			"scope": ["entity.other.attribute-name.namespace", "entity.name.tag.namespace", "meta.tag.preprocessor.xml"],
+			"settings": { "foreground": "#BD1FCC" }
+		},
+
+		// ── Stylesheets ──────────────────────────────────────────────────────
+		{
+			"name": "CSS: element selectors",
+			"scope": ["entity.name.tag.css", "entity.name.tag.scss", "entity.name.tag.less", "entity.name.tag.reference.scss", "entity.name.tag.wildcard"],
+			"settings": { "foreground": "#009933" }
+		},
+		{
+			"name": "CSS: class selectors",
+			"scope": ["entity.other.attribute-name.class", "entity.other.attribute-name.class.css", "entity.other.attribute-name.parent-selector"],
+			"settings": { "foreground": "#CC5E00" }
+		},
+		{
+			"name": "CSS: id selectors",
+			"scope": ["entity.other.attribute-name.id", "entity.other.attribute-name.id.css"],
+			"settings": { "foreground": "#009999" }
+		},
+		{
+			"name": "CSS: pseudo classes / elements",
+			"scope": [
+				"entity.other.attribute-name.pseudo-class",
+				"entity.other.attribute-name.pseudo-element",
+				"entity.other.attribute-name.pseudo-class.css",
+				"entity.other.attribute-name.pseudo-element.css"
+			],
+			"settings": { "foreground": "#BD1FCC" }
+		},
+		{
+			"name": "CSS: attribute selectors",
+			"scope": ["meta.attribute-selector entity.other.attribute-name", "entity.other.attribute-name.attribute"],
+			"settings": { "foreground": "#0066AD" }
+		},
+		{
+			"name": "CSS: properties",
+			"scope": [
+				"support.type.property-name.css",
+				"support.type.property-name.scss",
+				"support.type.property-name.less",
+				"support.type.vendored.property-name",
+				"meta.property-name",
+				"support.type.custom-property",
+				"variable.css",
+				"variable.argument.css",
+				"support.type.custom-property.name"
+			],
+			"settings": { "foreground": "#0066AD" }
+		},
+		{
+			"name": "CSS: at-rules & !important",
+			"scope": ["keyword.control.at-rule", "keyword.control.at-rule punctuation.definition.keyword", "keyword.other.important", "keyword.control.each", "keyword.control.if.scss"],
+			"settings": { "foreground": "#E62282" }
+		},
+		{
+			"name": "CSS: units",
+			"scope": ["keyword.other.unit", "keyword.other.unit.percentage"],
+			"settings": { "foreground": "#008C47" }
+		},
+		{
+			"name": "SCSS: variables & mixins",
+			"scope": ["variable.scss", "variable.sass", "variable.less", "variable.parameter.url", "variable.interpolation"],
+			"settings": { "foreground": "#393939" }
+		},
+		{
+			"name": "SCSS: mixin names",
+			"scope": ["entity.name.function.scss", "support.function.name.scss", "entity.other.attribute-name.placeholder"],
+			"settings": { "foreground": "#009999" }
+		},
+
+		// ── Data formats ─────────────────────────────────────────────────────
+		{
+			"name": "JSON keys (level 0)",
+			"scope": ["source.json meta.structure.dictionary.json support.type.property-name.json"],
+			"settings": { "foreground": "#E62282" }
+		},
+		{
+			"name": "JSON keys (level 1)",
+			"scope": ["source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"],
+			"settings": { "foreground": "#009999" }
+		},
+		{
+			"name": "JSON keys (level 2)",
+			"scope": ["source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"],
+			"settings": { "foreground": "#BD1FCC" }
+		},
+		{
+			"name": "JSON keys (level 3)",
+			"scope": ["source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"],
+			"settings": { "foreground": "#008C47" }
+		},
+		{
+			"name": "JSON keys (level 4)",
+			"scope": ["source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"],
+			"settings": { "foreground": "#5C2EB8" }
+		},
+		{
+			"name": "JSON keys (level 5)",
+			"scope": ["source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"],
+			"settings": { "foreground": "#008000" }
+		},
+		{
+			"name": "JSON keys (level 6)",
+			"scope": ["source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"],
+			"settings": { "foreground": "#CC5E00" }
+		},
+		{
+			"name": "JSON keys (level 7)",
+			"scope": ["source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"],
+			"settings": { "foreground": "#CC8F73" }
+		},
+		{
+			"name": "YAML / TOML / INI: sections, anchors & aliases",
+			"scope": [
+				"entity.name.section",
+				"entity.name.section.group-title.ini",
+				"support.type.property-name.table.toml",
+				"support.type.property-name.array.toml",
+				"entity.name.type.anchor.yaml",
+				"variable.other.alias.yaml",
+				"punctuation.definition.anchor.yaml",
+				"punctuation.definition.alias.yaml"
+			],
+			"settings": { "foreground": "#2E7366" }
+		},
+		{
+			"name": "YAML: block scalar indicators & document markers",
+			"scope": ["keyword.control.flow.block-scalar", "entity.other.document.begin.yaml", "punctuation.definition.block.sequence.item.yaml"],
+			"settings": { "foreground": "#00009C" }
+		},
+
+		// ── Markdown & markup ────────────────────────────────────────────────
+		{
+			"name": "Markdown: plain text",
+			"scope": ["text.html.markdown", "meta.paragraph.markdown", "markup.table"],
+			"settings": { "foreground": "#393939" }
+		},
+		{
+			"name": "Markup: headings",
+			"scope": [
+				"markup.heading",
+				"markup.heading entity.name",
+				"entity.name.section.markdown",
+				"markup.heading.markdown punctuation.definition.heading.markdown",
+				"markup.heading.setext"
+			],
+			"settings": { "foreground": "#008000", "fontStyle": "bold" }
+		},
+		{
+			"name": "Markup: bold",
+			"scope": ["markup.bold", "markup.bold string"],
+			"settings": { "foreground": "#E62282", "fontStyle": "bold" }
+		},
+		{
+			"name": "Markup: italic",
+			"scope": ["markup.italic", "markup.italic string"],
+			"settings": { "foreground": "#CC3838", "fontStyle": "italic" }
+		},
+		{
+			"name": "Markup: bold italic",
+			"scope": ["markup.bold markup.italic", "markup.italic markup.bold"],
+			"settings": { "foreground": "#CC3838", "fontStyle": "bold italic" }
+		},
+		{
+			"name": "Markup: strikethrough",
+			"scope": ["markup.strikethrough"],
+			"settings": { "fontStyle": "strikethrough" }
+		},
+		{
+			"name": "Markup: underline",
+			"scope": ["markup.underline"],
+			"settings": { "fontStyle": "underline" }
+		},
+		{
+			"name": "Markup: inline & fenced code",
+			"scope": [
+				"markup.inline.raw",
+				"markup.inline.raw.string.markdown",
+				"markup.raw.monospace"
+			],
+			"settings": { "foreground": "#5C2EB8" }
+		},
+		{
+			"name": "Markup: code fences & language id",
+			"scope": [
+				"punctuation.definition.markdown",
+				"punctuation.definition.raw.markdown",
+				"fenced_code.block.language",
+				"fenced_code.block.language.markdown",
+				"fenced_code.block.language.attributes.markdown"
+			],
+			"settings": { "foreground": "#898989" }
+		},
+		{
+			"name": "Markup: quotes",
+			"scope": ["markup.quote", "markup.quote.markdown", "punctuation.definition.quote.begin.markdown"],
+			"settings": { "foreground": "#676794", "fontStyle": "italic" }
+		},
+		{
+			"name": "Markup: list markers & separators",
+			"scope": ["punctuation.definition.list.begin.markdown", "beginning.punctuation.definition.list.markdown", "meta.separator", "meta.separator.markdown", "punctuation.definition.table"],
+			"settings": { "foreground": "#BD1FCC" }
+		},
+		{
+			"name": "Markup: link text",
+			"scope": ["string.other.link.title", "string.other.link.description", "string.other.link.title.markdown", "string.other.link.description.markdown", "constant.other.reference.link"],
+			"settings": { "foreground": "#0039E6" }
+		},
+		{
+			"name": "Markup: link URLs",
+			"scope": ["markup.underline.link", "markup.underline.link.markdown", "markup.underline.link.image.markdown", "meta.link.inline.markdown markup.underline.link"],
+			"settings": { "foreground": "#996B00", "fontStyle": "underline" }
+		},
+		{
+			"name": "LaTeX: commands & environments",
+			"scope": ["support.function.be.latex", "support.function.general.tex", "support.function.section.latex", "support.function.textbf.latex", "support.function.emph.latex", "keyword.control.preamble.latex", "keyword.control.include.latex", "punctuation.definition.function.latex", "support.function.math.tex", "constant.character.math.tex"],
+			"settings": { "foreground": "#E62282" }
+		},
+		{
+			"name": "LaTeX: environment names & math",
+			"scope": ["variable.parameter.function.latex", "support.class.math.block.environment.latex", "string.other.math", "meta.math.block"],
+			"settings": { "foreground": "#008C47" }
+		},
+
+		// ── Diff & git ───────────────────────────────────────────────────────
+		{
+			"name": "Inserted",
+			"scope": ["markup.inserted", "markup.inserted punctuation.definition.inserted", "markup.inserted.git_gutter"],
+			"settings": { "foreground": "#4B9D53" }
+		},
+		{
+			"name": "Deleted",
+			"scope": ["markup.deleted", "markup.deleted punctuation.definition.deleted", "markup.deleted.git_gutter"],
+			"settings": { "foreground": "#CC3838" }
+		},
+		{
+			"name": "Changed",
+			"scope": ["markup.changed", "markup.changed punctuation.definition.changed", "markup.changed.git_gutter"],
+			"settings": { "foreground": "#D18F1A" }
+		},
+		{
+			"name": "Diff headers & ranges",
+			"scope": ["meta.diff.header", "meta.diff.index", "meta.diff.header.from-file", "meta.diff.header.to-file", "punctuation.definition.from-file", "punctuation.definition.to-file"],
+			"settings": { "foreground": "#00009C" }
+		},
+		{
+			"name": "Diff range",
+			"scope": ["meta.diff.range", "meta.diff.range.unified", "punctuation.definition.range.diff"],
+			"settings": { "foreground": "#5C2EB8" }
+		},
+
+		// ── Readability: spread more of the Godot palette across languages ──
+		{
+			"name": "Library objects & singletons (like Godot's Input / OS)",
+			"scope": [
+				"support.variable",
+				"support.variable.dom",
+				"support.variable.object",
+				"support.class.console",
+				"variable.other.constant.object",
+				"variable.language.cmd"
+			],
+			"settings": { "foreground": "#1C8C66" }
+		},
+		{
+			"name": "Library & built-in calls (like Godot's print)",
+			"scope": [
+				"support.function.powershell",
+				"support.function.console",
+				"support.function.dom",
+				"support.function.json",
+				"support.function.mutator",
+				"support.function.promise",
+				"support.function.event-handler",
+				"entity.name.command",
+				"support.function.target.PHONY.makefile"
+			],
+			"settings": { "foreground": "#5C2EB8" }
+		},
+		{
+			"name": "Constants in UPPER_CASE",
+			"scope": ["variable.other.constant", "variable.other.enummember", "constant.other.caps", "entity.name.constant"],
+			"settings": { "foreground": "#008C47" }
+		},
+		{
+			"name": "GDScript constants stay plain text, as in Godot",
+			"scope": ["variable.other.constant.gdscript", "variable.other.enummember.gdscript"],
+			"settings": { "foreground": "#393939" }
+		},
+		{
+			"name": "Shell, PowerShell, Makefile & Batch $variables",
+			"scope": [
+				"variable.other.normal.shell",
+				"variable.other.bracket.shell",
+				"variable.other.special.shell",
+				"variable.other.positional.shell",
+				"variable.parameter.positional.shell",
+				"variable.other.assignment.shell",
+				"punctuation.definition.variable.shell",
+				"variable.other.readwrite.powershell",
+				"punctuation.definition.variable.powershell",
+				"variable.other.makefile",
+				"variable.other.batchfile",
+				"variable.parameter.batchfile",
+				"punctuation.definition.variable.batchfile"
+			],
+			"settings": { "foreground": "#CC8F73" }
+		},
+		{
+			"name": "Modifiers (public, static, readonly, override) - orange like the original True Godot",
+			"scope": ["storage.modifier", "keyword.other.modifier", "storage.modifier.async", "keyword.modifier"],
+			"settings": { "foreground": "#CC5E00" }
+		},
+		{
+			"name": "Pointer & reference markers stay symbols",
+			"scope": ["storage.modifier.pointer", "storage.modifier.reference", "storage.modifier.array.bracket"],
+			"settings": { "foreground": "#00009C" }
+		},
+		{
+			"name": "PowerShell word operators (-and, -not, -gt)",
+			"scope": ["keyword.operator.logical.powershell", "keyword.operator.comparison.powershell"],
+			"settings": { "foreground": "#E62282" }
+		},
+		{
+			"name": "HTML / XML / JSX attributes",
+			"scope": ["entity.other.attribute-name", "entity.other.attribute-name.localname.xml"],
+			"settings": { "foreground": "#CC5E00", "fontStyle": "italic" }
+		},
+		{
+			"name": "Data keys match the top level of JSON (YAML / TOML / INI)",
+			"scope": ["entity.name.tag.yaml", "support.type.property-name.toml", "variable.other.key.toml", "keyword.other.definition.ini"],
+			"settings": { "foreground": "#E62282" }
+		},
+		{
+			"name": "SQL table & database names",
+			"scope": ["constant.other.table-name.sql", "constant.other.database-name.sql", "entity.name.table"],
+			"settings": { "foreground": "#2E7366" }
+		},
+
+		// ── Original True Godot styling (0.4.2), kept on the Godot palette ──
+		{
+			"name": "Objects before a dot are green, as in the original True Godot",
+			"scope": ["variable.other.object", "variable.other.object.js", "variable.other.object.ts"],
+			"settings": { "foreground": "#009933" }
+		},
+		{
+			"name": "this / self in italics, as in the original True Godot",
+			"scope": ["variable.language", "variable.language.this", "variable.language.self", "variable.language.super", "variable.language.special.self", "variable.parameter.function.language.special.self"],
+			"settings": { "foreground": "#E62282", "fontStyle": "italic" }
+		},
+		{
+			"name": "static / override / virtual are pink, as in the original True Godot",
+			"scope": ["storage.modifier.static", "storage.modifier.override", "storage.modifier.virtual", "storage.modifier.abstract"],
+			"settings": { "foreground": "#BD1FCC" }
+		},
+		{
+			"name": "SQL statement keywords in the number colour, as in the original True Godot",
+			"scope": ["keyword.other.DML", "keyword.other.DDL", "keyword.other.create", "keyword.other.DML.sql", "keyword.other.create.sql"],
+			"settings": { "foreground": "#008C47" }
+		},
+		{
+			"name": "Namespaces & imports stay pale",
+			"scope": ["entity.name.namespace", "entity.name.type.namespace", "entity.name.module", "entity.name.package", "storage.modifier.import", "storage.modifier.package", "support.other.namespace"],
+			"settings": { "foreground": "#2E7366" }
+		},
+		{
+			"name": "GDScript keeps Godot's own colours",
+			"scope": ["entity.name.type.class.gdscript"],
+			"settings": { "foreground": "#1C8C66" }
+		},
+
+		// ── Errors & misc ────────────────────────────────────────────────────
+		{
+			"name": "Invalid",
+			"scope": ["invalid", "invalid.illegal", "invalid.broken", "invalid.unimplemented"],
+			"settings": { "foreground": "#CC3838" }
+		},
+		{
+			"name": "Deprecated",
+			"scope": ["invalid.deprecated"],
+			"settings": { "foreground": "#D18F1A", "fontStyle": "strikethrough" }
+		},
+		{
+			"name": "Links in code",
+			"scope": ["*url*", "*link*", "*uri*"],
+			"settings": { "fontStyle": "underline" }
+		}
+	],
+	"semanticTokenColors": {
+		"namespace": "#2E7366",
+		"module": "#2E7366",
+		"class": "#009933",
+		"struct": "#009933",
+		"interface": "#009933",
+		"enum": "#009933",
+		"type": "#009933",
+		"typeAlias": "#009933",
+		"class.defaultLibrary": "#1C8C66",
+		"struct.defaultLibrary": "#1C8C66",
+		"interface.defaultLibrary": "#1C8C66",
+		"enum.defaultLibrary": "#1C8C66",
+		"type.defaultLibrary": "#1C8C66",
+		"namespace.defaultLibrary": "#1C8C66",
+		"builtinType": "#009933",
+		"typeParameter": "#009933",
+		"function": "#0039E6",
+		"method": "#0039E6",
+		"function.declaration": "#009999",
+		"method.declaration": "#009999",
+		"function.defaultLibrary": "#5C2EB8",
+		"method.defaultLibrary": "#5C2EB8",
+		"builtinFunction": "#5C2EB8",
+		"macro": "#5C2EB8",
+		"decorator": "#CC5E00",
+		"annotation": "#CC5E00",
+		"property": "#0066AD",
+		"property.declaration": "#0066AD",
+		"member": "#0066AD",
+		"field": "#0066AD",
+		"event": "#0066AD",
+		"enumMember": "#0066AD",
+		"variable": "#393939",
+		"variable.readonly": "#393939",
+		"variable.defaultLibrary": "#1C8C66",
+		"variable.readonly.defaultLibrary": "#1C8C66",
+		"class.readonly.defaultLibrary": "#1C8C66",
+		"parameter": "#393939",
+		"label": "#393939",
+		"selfKeyword": "#E62282",
+		"selfParameter": "#E62282",
+		"clsParameter": "#E62282",
+		"builtinConstant": "#E62282",
+		"keyword": "#E62282",
+		"number": "#008C47",
+		"string": "#996B00",
+		"regexp": "#2E8C00",
+		"operator": "#00009C",
+		"comment": "#898989",
+		"*.deprecated": { "fontStyle": "strikethrough" }
+	}
+}
