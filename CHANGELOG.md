@@ -2,6 +2,10 @@
 
 All notable changes to the True Godot Theme will be documented in this file.
 
+## [04/12/2026]
+- Added True Godot Light (Godot 4.4 Light theme)
+- Added True Godot Modern and True Godot Modern Light (Godot 4.6+ default Modern theme)
+
 ## [06/10/2026]
 - Tweaked or added highlighting for 40+ languages
 - Semantic token colours with many more UI colours

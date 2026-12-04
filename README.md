@@ -6,6 +6,13 @@ This theme is meant to replicate the Godot 4 editor and script editor colours. W
 
 All the colours are taken straight from the Godot 4 editor, so your code should look just like it does in Godot.
 
+### Themes:
+
+* **True Godot**: the Godot 4.4 default dark theme
+* **True Godot Light**: the Godot 4.4 Light theme
+* **True Godot Modern**: the Godot 4.6+ default Modern theme
+* **True Godot Modern Light**: the Godot 4.6+ Modern Light theme
+
 ### Language Support:
 
 * **GD Script** (with the [godot-tools](https://marketplace.visualstudio.com/items?itemName=geequlim.godot-tools) extension)
